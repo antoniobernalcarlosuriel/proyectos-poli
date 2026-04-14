@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ZONA OVALADA — Fútbol Americano</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body id="inicio" class="bg-light">
+
+  <header class="bg-danger text-white text-center py-4">
+    <h1 class="fw-bold text-uppercase">
+      ZONA OVALADA 
+      <span class="fw-light fs-4">Fútbol Americano</span>
+    </h1>
+  </header>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <div class="collapse navbar-collapse show">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reglas">Reglas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#posiciones">Posiciones</a></li>
+          <li class="nav-item"><a class="nav-link" href="#partidos">Partidos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="bg-dark text-white text-center py-5">
+    <div class="container">
+      <h2 class="display-5 fw-bold text-uppercase">Fuerza, estrategia y equipo</h2>
+      <p class="lead fst-italic">Descubre lo esencial del fútbol americano en un solo lugar.</p>
+    </div>
+  </section>
+
+  <main class="container my-5">
+
+    <section id="reglas" class="mb-5">
+      <h2 class="text-danger fw-bold border-bottom border-danger pb-2">Reglas básicas</h2>
+
+      <p>
+        El objetivo es <span class="text-danger fw-bold">anotar</span> avanzando el balón.
+        El equipo tiene <span class="fw-bold">4 oportunidades (downs)</span> para avanzar 10 yardas.
+        Si lo logra, obtiene otro intento.
+        El <span class="text-danger fw-bold">touchdown vale 6 puntos</span> y el gol de campo 3.
+      </p>
+    </section>
+
+    <section id="posiciones" class="mb-5">
+      <h2 class="text-danger fw-bold border-bottom border-danger pb-2">Posiciones</h2>
+
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="card p-3">
+            <h3 class="text-danger fw-bold">Ofensiva</h3>
+            <p>
+              <strong class="text-danger">QB:</strong> lidera la ofensiva.<br>
+              <strong class="text-danger">RB:</strong> corre con el balón.<br>
+              <strong class="text-danger">WR:</strong> recibe pases.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card p-3">
+            <h3 class="text-danger fw-bold">Defensiva</h3>
+            <p>
+              <strong class="text-danger">DL:</strong> presiona al QB.<br>
+              <strong class="text-danger">LB:</strong> defiende y taclea.<br>
+              <strong class="text-danger">CB/S:</strong> cubren pases.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card p-3">
+            <h3 class="text-danger fw-bold">Equipos especiales</h3>
+            <p>Unidad encargada de patadas y jugadas especiales.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="partidos" class="mb-5">
+      <h2 class="text-danger fw-bold border-bottom border-danger pb-2">Próximos partidos</h2>
+
+      <ul class="list-group">
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          <span class="fw-bold">Halcones vs. Toros</span>
+          <span class="badge bg-primary fs-6">Sábado 17:00</span>
+        </li>
+
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          <span class="fw-bold">Jaguares vs. Guerreros</span>
+          <span class="badge bg-danger fs-6">Domingo 12:00</span>
+        </li>
+
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          <span class="fw-bold">Titanes vs. Lobos</span>
+          <span class="badge bg-secondary fs-6">Domingo 16:30</span>
+        </li>
+      </ul>
+
+      <p class="mt-2 text-muted">*Horarios tentativos.</p>
+    </section>
+
+    <section id="contacto">
+      <h2 class="text-danger fw-bold border-bottom border-danger pb-2">Contacto</h2>
+
+      <form>
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Tu nombre">
+        </div>
+
+        <div class="mb-3">
+          <input type="email" class="form-control" placeholder="Tu correo">
+        </div>
+
+        <div class="mb-3">
+          <textarea class="form-control" rows="3" placeholder="Mensaje"></textarea>
+        </div>
+
+        <button class="btn btn-danger w-100 fw-bold text-uppercase">
+          Enviar mensaje
+        </button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">© ZONA OVALADA</p>
+  </footer>
+
+</body>
+</html>
